@@ -6,10 +6,10 @@ Aplicação frontend em React para consultar **personagens** e **episódios** da
 
 | Campo | Valor |
 | --- | --- |
-| Nome completo | `[PREENCHER]` |
-| Matrícula | `[PREENCHER]` |
-| Usuário do GitHub | `[PREENCHER]` |
-| Repositório | `https://github.com/[USUARIO]/dashboardRickAndMorty` |
+| Nome completo | `[Davi Henrique Floriano Maia]` |
+| Matrícula | `[24009979]` |
+| Usuário do GitHub | `[SoonyHayes117]` |
+| Repositório | `https://github.com/[SoonyHayes117]/dashboardRickAndMorty` |
 
 ## Descrição e objetivo
 
