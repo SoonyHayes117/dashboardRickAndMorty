@@ -1,0 +1,46 @@
+.state-message {
+  --state-color: var(--color-purple);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 560px;
+  margin: var(--space-6) auto;
+  padding: var(--space-7) var(--space-5);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  background: rgba(13, 20, 28, 0.6);
+  text-align: center;
+  animation: rise-in 300ms ease-out both;
+}
+
+.state-message--error {
+  --state-color: var(--color-dead);
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--color-dead) 40%, var(--color-border));
+}
+
+.state-message__icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  color: var(--state-color);
+  background: color-mix(in srgb, var(--state-color) 14%, transparent);
+  box-shadow: 0 0 40px color-mix(in srgb, var(--state-color) 30%, transparent);
+}
+
+.state-message__title {
+  font-size: var(--text-xl);
+  font-weight: 750;
+}
+
+.state-message__description {
+  max-width: 44ch;
+  color: var(--color-text-muted);
+}
+
+.state-message .button {
+  margin-top: var(--space-2);
+}

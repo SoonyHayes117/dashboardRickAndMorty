@@ -1,0 +1,65 @@
+.skeleton-card {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.skeleton-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.skeleton-card--episode .skeleton-card__body {
+  padding: var(--space-5);
+  min-height: 190px;
+}
+
+.skeleton {
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-elevated) 0%,
+    var(--color-surface-hover) 40%,
+    rgba(151, 206, 76, 0.08) 50%,
+    var(--color-surface-hover) 60%,
+    var(--color-bg-elevated) 100%
+  );
+  background-size: 300% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+
+.skeleton--media {
+  aspect-ratio: 1;
+  border-radius: 0;
+}
+
+.skeleton--chip {
+  width: 72px;
+  height: 24px;
+}
+
+.skeleton--title {
+  width: 70%;
+  height: 20px;
+}
+
+.skeleton--line {
+  width: 100%;
+  height: 12px;
+}
+
+.skeleton--short {
+  width: 55%;
+}
+
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}

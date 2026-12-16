@@ -1,0 +1,44 @@
+.status-badge {
+  --status-color: var(--color-unknown);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid color-mix(in srgb, var(--status-color) 45%, transparent);
+  border-radius: var(--radius-full);
+  background: rgba(7, 11, 16, 0.82);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--status-color);
+}
+
+.status-badge--alive {
+  --status-color: var(--color-alive);
+}
+
+.status-badge--dead {
+  --status-color: var(--color-dead);
+}
+
+.status-badge__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--status-color);
+}
+
+/* Personagens vivos "pulsam" discretamente */
+.status-badge--alive .status-badge__dot {
+  animation: status-pulse 2s ease-out infinite;
+}
+
+@keyframes status-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-alive) 70%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 7px transparent;
+  }
+}

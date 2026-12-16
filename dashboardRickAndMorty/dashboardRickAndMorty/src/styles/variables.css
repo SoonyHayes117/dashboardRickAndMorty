@@ -1,0 +1,60 @@
+/* Tokens de design: cores, tipografia, espaçamentos e sombras usados em toda a aplicação. */
+:root {
+  /* Superfícies (tema escuro) */
+  --color-bg: #070b10;
+  --color-bg-elevated: #0d141c;
+  --color-surface: #111a24;
+  --color-surface-hover: #162230;
+  --color-border: #1f2d3c;
+  --color-border-strong: #2c3f53;
+
+  /* Texto */
+  --color-text: #e6edf3;
+  --color-text-muted: #93a4b5;
+  --color-text-subtle: #66788a;
+
+  /* Paleta inspirada nos portais */
+  --color-portal: #97ce4c;
+  --color-portal-bright: #b6f25a;
+  --color-portal-dim: rgba(151, 206, 76, 0.14);
+  --color-cyan: #3dd6e8;
+  --color-cyan-dim: rgba(61, 214, 232, 0.14);
+  --color-purple: #a78bfa;
+  --color-purple-dim: rgba(167, 139, 250, 0.16);
+
+  /* Status dos personagens */
+  --color-alive: #5ee27a;
+  --color-dead: #ff5c6c;
+  --color-unknown: #9aa7b4;
+
+  /* Tipografia (fontes do sistema: sem dependência de download) */
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.9rem, 1.4rem + 2vw, 2.75rem);
+
+  /* Espaçamentos e formas */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-full: 999px;
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 0 1px rgba(151, 206, 76, 0.35), 0 12px 40px -12px rgba(151, 206, 76, 0.35);
+
+  --transition: 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  --container-width: 1240px;
+}
