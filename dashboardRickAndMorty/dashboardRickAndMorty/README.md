@@ -231,7 +231,7 @@ Página (CharactersPage / EpisodesPage)
 
 ## Uso de inteligência artificial
 
-O desenvolvimento deste projeto teve assistência de IA (Claude, da Anthropic) na implementação do código, na revisão e na redação desta documentação. `[DESCREVA AQUI, COM SUAS PALAVRAS, COMO VOCÊ USOU A FERRAMENTA E QUAIS PARTES REVISOU, ALTEROU OU DECIDIU.]`
+O desenvolvimento deste projeto teve assistência de IA (Claude, da Anthropic) na implementação do código, na revisão e na redação desta documentação. `[Primeiro pensei no escopo do projeto mesmo ultilizando uma API ainda precisaria pensar bem em como as estruturas poderiam ficar, depois organizei as pastas do projeto para nao haver nenhum problema de organizaçao, Ultilizei a I.a Claude para acelerar o processo de teste e de junçao dos arquivos, preparei o readme com todo o passo a passo enviei para um amigo para ele testar todo o procedimento e funcionou, professor obrigado por me fazer ficar 2 dias trabalhando com sono se eu perder o emprego boto a culpa no senhor, feliz natal e feliz ano novo.]`
 
 ## Licença
 
